@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "info-card.svg")
 STATIC = bool(os.environ.get("STATIC"))
 
-W, H = 520, 420
+W, H = 560, 455
 PAD = 20
 TITLEBAR_H = 30
 KEY_X = PAD
@@ -36,7 +36,6 @@ HOST = "bakarbobokhidze"   # shown as  host@github  in the header
 ROWS = [
     ("host",),
     ("kv", "Now", "Full-Stack Web Dev (Indie / IE)"),
-    ("kv", "-"),
     ("kv", "Also", "CS Student @ ATSU, Kutaisi"),
     ("kv", "Edu", "B.Sc. CS, ATSU '28"),
     ("gap",),
@@ -48,8 +47,10 @@ ROWS = [
     ("gap",),
     ("sec", "Highlights"),
     ("bul", "sherautoimport.ge — dealer CRM, VIN APIs & PDFs"),
-    ("bul", "irff.ge — Kutaisi dining map & QR menus"),
-    ("bul", "Flora Geguti — bilingual catalog on Cloudflare"),
+    ("bul", "irff.ge — Imereti Football Federation site"),
+    ("bul", "Flora Geguti — plant shop & catalog on Cloudflare"),
+    ("bul", "prestige-real-estate — apartment sales & rentals"),
+    ("bul", "School-Trip-Planner — trip planner with built-in AI"),
 ]
 
 
